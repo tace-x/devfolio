@@ -1,4 +1,5 @@
 const themeToggle = document.querySelector("#theme-toggle");
+const backToTop = document.querySelector("#back-to-top");
 const navigationLinks = [...document.querySelectorAll("nav a")];
 const sections = [...document.querySelectorAll("main section[id], footer[id]")];
 const storedTheme = localStorage.getItem("devfolio-theme");
@@ -45,8 +46,19 @@ function updatePageIndicators() {
       link.getAttribute("href") === `#${currentSection.id}`,
     );
   });
+  backToTop.classList.toggle("visible", window.scrollY > 500);
 }
 
 window.addEventListener("scroll", updatePageIndicators, { passive: true });
 window.addEventListener("resize", updatePageIndicators);
 updatePageIndicators();
+
+backToTop.addEventListener("click", () => {
+  const prefersReducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)",
+  ).matches;
+  window.scrollTo({
+    top: 0,
+    behavior: prefersReducedMotion ? "auto" : "smooth",
+  });
+});

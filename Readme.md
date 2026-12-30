@@ -12,6 +12,10 @@ A simple personal portfolio built with semantic HTML and responsive CSS.
 - Hero introduction and skill list
 - Project technology tags
 - Active navigation and scroll progress indicators
+- Back-to-top control
+- Completed project status labels
+- Reduced-motion support
+- Print-friendly portfolio layout
 
 ## Run locally
 
