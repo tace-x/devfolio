@@ -26,6 +26,15 @@
     </div>
   </header>
   <main>
+    <section class="hero container" aria-labelledby="hero-title">
+      <p class="eyebrow">Student developer · Kerala, India</p>
+      <h2 id="hero-title">Building useful things one project at a time.</h2>
+      <p class="hero-copy">
+        I learn by creating practical websites and small programs, then refining
+        them with accessible markup, responsive layouts, and clean logic.
+      </p>
+      <a class="hero-link" href="#projects">Explore my projects</a>
+    </section>
     <section id="about" class="container">
       <h2>About Me</h2>
       <p>
@@ -33,6 +42,13 @@
         programming through practical projects. I enjoy building simple
         websites and improving my skills in HTML, CSS, and Python.
       </p>
+      <ul class="skills" aria-label="Current skills">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Python</li>
+        <li>Responsive Design</li>
+        <li>Accessibility</li>
+      </ul>
     </section>
     <section id="projects" class="container">
       <h2>My Projects</h2>
@@ -40,16 +56,19 @@
         <article class="project-card">
           <h3>Responsive Gallery</h3>
           <p>A responsive image gallery built using CSS Grid and media queries.</p>
+          <p class="project-tags"><span>HTML</span><span>CSS Grid</span></p>
           <a href="#contact">Ask about this project</a>
         </article>
         <article class="project-card">
           <h3>Class Timetable</h3>
           <p>An accessible class timetable created using semantic HTML tables.</p>
+          <p class="project-tags"><span>HTML</span><span>Accessibility</span></p>
           <a href="#contact">Ask about this project</a>
         </article>
         <article class="project-card">
           <h3>Speed-Distance Calculator</h3>
           <p>A Python program that calculates distance using speed and time.</p>
+          <p class="project-tags"><span>Python</span><span>Logic</span></p>
           <a href="#contact">Ask about this project</a>
         </article>
       </div>
@@ -67,7 +86,7 @@
           LinkedIn
         </a>
       </div>
-      <p>&copy; 2026 Immanuel Melbin</p>
+      <p>&copy; <span id="current-year">2026</span> Immanuel Melbin</p>
     </div>
   </footer>
 </body>

@@ -9,6 +9,9 @@ A simple personal portfolio built with semantic HTML and responsive CSS.
 - Light and dark themes with saved preference
 - Keyboard-visible focus styles
 - Custom SVG favicon
+- Hero introduction and skill list
+- Project technology tags
+- Active navigation and scroll progress indicators
 
 ## Run locally
 
